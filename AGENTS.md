@@ -19,7 +19,7 @@ Batocera Linux shell scripts for installing/updating Tailscale. The git repo is 
 - Never hardcode a Tailscale version or versioned extraction directory. Download `https://pkgs.tailscale.com/stable/tailscale_latest_${arch}.tgz` and derive the extracted dir with `tar -tzf ... | head -n1 | cut -d/ -f1`. `install.sh` runs `gunzip` then `tar -xf *.tar`; exit-node installers extract `.tgz` directly.
 - Architecture mapping is duplicated in all installers and `update.sh` and must stay in sync. `x86_64|amd64` maps to `amd64`, `x86|i386|i686` to `386`, `aarch64|arm64` to `arm64`, `armv7l|armv6l|aarch32|arm` to `arm`, and `riscv64` to `riscv64`; unsupported architectures fail fast.
 - Scripts are documented for `curl ... | bash`; interactive prompts must read from `/dev/tty`, not stdin (stdin contains the script). Default safely when no TTY is available. The Headscale prompt normalizes a bare domain to `https://...` and saves the value to `/userdata/tailscale/login_server`.
-- README curl commands for existing installers point to the `codecs02-marcher` raw URL while `update.sh` uses `the-diy-daddy`; do not rewrite these URLs without checking intent.
+- README curl commands point to the `pedrompcaetano/batocera-tailscale` fork's `main` branch raw URLs; keep installer and update links consistent with the user's repository.
 
 ## Verification
 - Syntax-check changed scripts: `bash -n *.sh`.
