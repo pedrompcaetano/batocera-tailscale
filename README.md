@@ -1,5 +1,8 @@
 # Batocera-Tailscale....
 
+> [!NOTE]
+> **This repository is archived.** All changes from this fork have been merged into the upstream project at [the-diy-daddy/batocera-tailscale](https://github.com/the-diy-daddy/batocera-tailscale). Please use the upstream repository for installation, updates, issues, and development.
+
 **Access you batocera machine from anywhere in the world or use it as a vpn server.**
 
 **Run Tailscale in batocera with Subnet, Accept Routes and Exit node. Tailscale starts at boot.**
@@ -14,19 +17,19 @@
 
 ***If you want only subnet to then use below script.***
 
-    curl -L https://raw.githubusercontent.com/pedrompcaetano/batocera-tailscale/refs/heads/main/install.sh | bash
+    curl -L https://raw.githubusercontent.com/the-diy-daddy/batocera-tailscale/refs/heads/main/install.sh | bash
 
 ***If you want exit node and subnet to then use this script.***
 
-    curl -L https://raw.githubusercontent.com/pedrompcaetano/batocera-tailscale/refs/heads/main/install_exit_node.sh | bash
+    curl -L https://raw.githubusercontent.com/the-diy-daddy/batocera-tailscale/refs/heads/main/install_exit_node.sh | bash
 
 ***If you want exit node and without accept routes then use this script.***
 
-    curl -L https://raw.githubusercontent.com/pedrompcaetano/batocera-tailscale/refs/heads/main/install_exit_node_without_accept_routes.sh | bash
+    curl -L https://raw.githubusercontent.com/the-diy-daddy/batocera-tailscale/refs/heads/main/install_exit_node_without_accept_routes.sh | bash
 
 ***To update Tailscale to the latest version without reinstalling (your state and configuration are preserved), use this script.***
 
-    curl -L https://raw.githubusercontent.com/pedrompcaetano/batocera-tailscale/refs/heads/main/update.sh | bash
+    curl -L https://raw.githubusercontent.com/the-diy-daddy/batocera-tailscale/refs/heads/main/update.sh | bash
 
 ***Using Headscale or another custom control server:***
 
